@@ -281,7 +281,10 @@ final class SoundEngine {
         if (!enabled() || measuring || bypass) { release(); lastEffective = ""; return; }
         String id = effective()[0];
         boolean night = "night".equals(id);
-        int[] g = gains(id);
+        // Two layers. Before the compressor: loudness, clear voice and bass punch, the shaping the compressor is
+        // meant to react to. After it: the owner's curve and the room correction, so a band the owner lifts is heard
+        // in full with every effect on instead of being squeezed back by the compressor.
+        float[] g = new float[BANDS];
         if (loudness()) {
             // Ears hear less bass and treble when it is quiet: lift them more the lower the volume.
             // Peak lift where speakers and soundbars still play (60-125 Hz), not at 31 Hz that small subs cannot.
@@ -290,39 +293,42 @@ final class SoundEngine {
             boolean external = "arc".equals(output) || "spdif".equals(output);
             float amt = external ? max : max * (1 - volume);
             float[] shape = {0.5f, 1f, 0.8f, 0.35f, 0, 0, 0, 0.25f, 0.5f, 0.6f};
-            for (int i = 0; i < BANDS; i++) g[i] = Math.min(MAX_DB, Math.round(g[i] + amt * shape[i]));
+            for (int i = 0; i < BANDS; i++) g[i] += amt * shape[i];
         }
         // Clear voice and bass punch also shape the curve, so they are heard on loud, finished music too, where a
         // compressor alone changes little.
         if (voice()) {
             float[] v = {0, 0, -1, -2, -1, 1, 3.5f, 3, 1, 0};
-            for (int i = 0; i < BANDS; i++) g[i] = Math.max(MIN_DB, Math.min(MAX_DB, Math.round(g[i] + v[i])));
+            for (int i = 0; i < BANDS; i++) g[i] += v[i];
         }
         if (punch()) {
             float[] pb = {2, 5, 4, 1, -1, 0, 0, 0, 0, 0};
-            for (int i = 0; i < BANDS; i++) g[i] = Math.max(MIN_DB, Math.min(MAX_DB, Math.round(g[i] + pb[i])));
+            for (int i = 0; i < BANDS; i++) g[i] += pb[i];
         }
+        for (int i = 0; i < BANDS; i++) g[i] = Math.max(MIN_DB, Math.min(MAX_DB, g[i]));
+        float[] user = postCurve(gains(id));
         boolean level = leveling() || night;
         for (int attempt = 0; attempt < 2; attempt++) {
             try {
                 if (dp == null || !dp.hasControl()) create();
                 DynamicsProcessing.Eq eq = new DynamicsProcessing.Eq(true, true, BANDS);
-                int max = 0;
+                float preMax = 0;
                 for (int i = 0; i < BANDS; i++) {
                     eq.setBand(i, new DynamicsProcessing.EqBand(true, EDGES[i], g[i]));
-                    max = Math.max(max, g[i]);
+                    preMax = Math.max(preMax, g[i]);
                 }
                 dp.setPreEqAllChannelsTo(eq);
                 boolean roomOn = roomOn();
                 float[] r = room();
-                DynamicsProcessing.Eq post = new DynamicsProcessing.Eq(true, roomOn, ROOM_BANDS);
-                float roomMax = 0;
+                DynamicsProcessing.Eq post = new DynamicsProcessing.Eq(true, true, ROOM_BANDS);
+                float postMax = 0;
                 for (int i = 0; i < ROOM_BANDS; i++) {
-                    post.setBand(i, new DynamicsProcessing.EqBand(roomOn, ROOM_EDGES[i], roomOn ? r[i] : 0f));
-                    if (roomOn) roomMax = Math.max(roomMax, r[i]);
+                    float v = Math.max(MIN_DB, Math.min(MAX_DB, user[i] + (roomOn ? r[i] : 0f)));
+                    post.setBand(i, new DynamicsProcessing.EqBand(true, ROOM_EDGES[i], v));
+                    postMax = Math.max(postMax, v);
                 }
                 dp.setPostEqAllChannelsTo(post);
-                max = Math.round(max + roomMax);
+                float max = preMax + postMax;
                 dp.setMbcAllChannelsTo(mbc(level, night, voice(), punch()));
                 // Some headroom for the boost; the limiter catches the rest. Taking the whole boost back made every
                 // lift sound mostly like "quieter".
@@ -338,6 +344,21 @@ final class SoundEngine {
                 release();
             }
         }
+    }
+
+    /** The owner's 10-band curve spread over the 31 third-octave bands of the post-EQ, smooth in log frequency. */
+    private static float[] postCurve(int[] g) {
+        float[] out = new float[ROOM_BANDS];
+        for (int i = 0; i < ROOM_BANDS; i++) {
+            // Band k is centred on 31.25 * 2^k Hz.
+            double x = Math.log(ROOM_CENTRES[i] / 31.25) / Math.log(2);
+            if (x <= 0) { out[i] = g[0]; continue; }
+            if (x >= BANDS - 1) { out[i] = g[BANDS - 1]; continue; }
+            int k = (int) Math.floor(x);
+            double t = x - k;
+            out[i] = (float) (g[k] * (1 - t) + g[k + 1] * t);
+        }
+        return out;
     }
 
     /**

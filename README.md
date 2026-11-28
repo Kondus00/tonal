@@ -93,7 +93,7 @@ Keystore; the phone warns once because no authority signed it, and the TV shows 
 
 | File | What it is |
 |---|---|
-| `SoundEngine.java` | The effect: 10-band pre-EQ, 4-band compressor, 31-band room layer (post-EQ) and a limiter in one `DynamicsProcessing` on session 0; presets, profiles per output, loudness. |
+| `SoundEngine.java` | The effect, one `DynamicsProcessing` on session 0: loudness, clear voice and bass punch before a 4-band compressor, then your equaliser curve and the room correction in a 31-band post-EQ, so the compressor never squeezes your curve back, and a limiter. Presets, profiles per output. |
 | `FxService.java` | The background service: keeps the effect alive, follows the output and the volume, moves offloaded Dolby audio back through the mixer. |
 | `FxActivity.java`, `EqView.java` | The TV screen and the equaliser drawn over the spectrum. |
 | `Spectrum.java` | Live spectrum from the output mix. |
