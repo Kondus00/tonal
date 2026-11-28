@@ -45,6 +45,8 @@ public class FxActivity extends Activity {
         titles.addView(Ui.text(this, getString(R.string.app_name), 24, Ui.TEXT, Ui.SANS));
         status = Ui.text(this, "", 13, Ui.TEXT2, Ui.SANS);
         status.setPadding(0, dp(8), 0, dp(2));
+        status.setSingleLine(true);
+        status.setEllipsize(android.text.TextUtils.TruncateAt.END);
         titles.addView(status);
         header.addView(titles, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
         power = pill("");
