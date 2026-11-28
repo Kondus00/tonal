@@ -6,7 +6,6 @@
     <string name="effects_off">Effecten uit</string>
     <string name="phone">Telefoon</string>
     <string name="mode_label">Modus</string>
-    <string name="toggle_auto">Modus per app</string>
     <string name="toggle_level">Volume-egalisatie</string>
     <string name="toggle_night">Nacht %1$d–%2$d</string>
     <string name="state_on">aan</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">De achtergronddienst staat uit, het effect stopt als je de app sluit</string>
     <string name="status_off">Fabrieksgeluid</string>
     <string name="status_night">%1$s volgens schema, tot %2$d:00</string>
-    <string name="status_app">%1$s voor %2$s</string>
     <string name="note">Werkt in apps zoals Spotify en YouTube. HDMI-ingangen, live tv en video die de tv zelf in zijn chip decodeert gaan eromheen</string>
     <string name="cycle_label">Geluidsmodus</string>
     <string name="preset_flat">Standaard</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">sinds %1$s</string>
     <string name="web_connecting">Verbinden met de tv</string>
     <string name="web_automatic">Automatisch</string>
-    <string name="web_by_app">Modus per app</string>
     <string name="web_night_schedule">Nacht volgens schema</string>
-    <string name="web_apps">Apps</string>
-    <string name="web_no_change">Geen wijziging</string>
     <string name="web_why_night">%1$s volgens schema</string>
-    <string name="web_why_app">%1$s per app</string>
     <string name="web_revoked_title">Deze code werkt niet meer</string>
     <string name="web_revoked_body">Op de tv is een nieuwe code gemaakt. Scan hem opnieuw om het geluid te blijven bedienen</string>
     <string name="web_no_connection">Geen verbinding met de tv</string>
     <string name="web_spectrum">Live spectrum en equalizercurve</string>
-    <string name="mic_title">Microfoontest</string>
-    <string name="mic_start">Test starten</string>
-    <string name="mic_body">Sta de microfoon toe en maak wat geluid bij de telefoon. De balk moet bewegen</string>
-    <string name="mic_ok">De microfoon werkt</string>
-    <string name="mic_denied">De browser heeft de microfoon niet toegestaan</string>
-    <string name="mic_insecure">Deze pagina is niet beveiligd, dus de browser blokkeert de microfoon</string>
-    <string name="mic_link">Microfoontest (HTTPS)</string>
     <string name="eq_hint">OK om te bewerken</string>
     <string name="eq_hint_editing">Pijlen passen aan · Terug om te stoppen</string>
     <string name="toggle_room">Ruimtecorrectie</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Koptelefoon</string>
     <string name="output_usb">USB-audio</string>
     <string name="web_compare_hold">Ingedrukt houden voor het origineel</string>
-    <string name="web_output">Uitgang</string>
     <string name="cycle_hint">Houd OK voor de afstandsbediening</string>
     <string name="web_cycle">Op de knop van de afstandsbediening</string>
     <string name="loud_light">licht</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">sterk</string>
     <string name="toggle_voice">Heldere stem</string>
     <string name="toggle_punch">Baspunch</string>
-    <string name="toggle_space">Ruimte</string>
-    <string name="space_small">klein</string>
-    <string name="space_medium">middel</string>
-    <string name="space_large">zaal</string>
 </resources>

@@ -6,7 +6,6 @@
     <string name="effects_off">Effekte aus</string>
     <string name="phone">Handy</string>
     <string name="mode_label">Modus</string>
-    <string name="toggle_auto">Modus je App</string>
     <string name="toggle_level">Lautstärkeausgleich</string>
     <string name="toggle_night">Nacht %1$d–%2$d</string>
     <string name="state_on">an</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Hintergrunddienst ist aus, der Effekt endet beim Schließen der App</string>
     <string name="status_off">Werksklang</string>
     <string name="status_night">%1$s nach Zeitplan, bis %2$d:00</string>
-    <string name="status_app">%1$s für %2$s</string>
     <string name="note">Wirkt in Apps wie Spotify und YouTube. HDMI-Eingänge, Live-TV und Videos, die der Fernseher direkt im Chip dekodiert, umgehen ihn</string>
     <string name="cycle_label">Klangmodus</string>
     <string name="preset_flat">Standard</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">seit %1$s</string>
     <string name="web_connecting">Verbinde mit dem Fernseher</string>
     <string name="web_automatic">Automatisch</string>
-    <string name="web_by_app">Modus nach App</string>
     <string name="web_night_schedule">Nacht nach Zeitplan</string>
-    <string name="web_apps">Apps</string>
-    <string name="web_no_change">Keine Änderung</string>
     <string name="web_why_night">%1$s nach Zeitplan</string>
-    <string name="web_why_app">%1$s nach App</string>
     <string name="web_revoked_title">Dieser Code gilt nicht mehr</string>
     <string name="web_revoked_body">Auf dem Fernseher wurde ein neuer Code erstellt. Scanne ihn erneut, um den Klang weiter zu steuern</string>
     <string name="web_no_connection">Keine Verbindung zum Fernseher</string>
     <string name="web_spectrum">Live-Spektrum und Equalizer-Kurve</string>
-    <string name="mic_title">Mikrofontest</string>
-    <string name="mic_start">Test starten</string>
-    <string name="mic_body">Erlaube das Mikrofon und mach etwas Lärm am Handy. Der Balken sollte sich bewegen</string>
-    <string name="mic_ok">Das Mikrofon funktioniert</string>
-    <string name="mic_denied">Der Browser hat das Mikrofon nicht erlaubt</string>
-    <string name="mic_insecure">Diese Seite ist nicht sicher, daher sperrt der Browser das Mikrofon</string>
-    <string name="mic_link">Mikrofontest (HTTPS)</string>
     <string name="eq_hint">OK zum Bearbeiten</string>
     <string name="eq_hint_editing">Pfeile ändern · Zurück zum Beenden</string>
     <string name="toggle_room">Raumkorrektur</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Kopfhörer</string>
     <string name="output_usb">USB-Audio</string>
     <string name="web_compare_hold">Gedrückt halten für den Originalklang</string>
-    <string name="web_output">Ausgang</string>
     <string name="cycle_hint">OK halten: auf die Fernbedienung</string>
     <string name="web_cycle">Auf der Fernbedienungstaste</string>
     <string name="loud_light">leicht</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">stark</string>
     <string name="toggle_voice">Klare Stimme</string>
     <string name="toggle_punch">Bass-Punch</string>
-    <string name="toggle_space">Raum</string>
-    <string name="space_small">klein</string>
-    <string name="space_medium">mittel</string>
-    <string name="space_large">Saal</string>
 </resources>

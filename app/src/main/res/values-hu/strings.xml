@@ -6,7 +6,6 @@
     <string name="effects_off">Effektek ki</string>
     <string name="phone">Telefon</string>
     <string name="mode_label">Mód</string>
-    <string name="toggle_auto">Mód alkalmazásonként</string>
     <string name="toggle_level">Hangerő-kiegyenlítés</string>
     <string name="toggle_night">Éjszaka %1$d–%2$d</string>
     <string name="state_on">be</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">A háttérszolgáltatás ki van kapcsolva, az effekt az alkalmazás bezárásakor leáll</string>
     <string name="status_off">Gyári hang</string>
     <string name="status_night">%1$s időzítve, %2$d:00-ig</string>
-    <string name="status_app">%1$s – %2$s</string>
     <string name="note">Olyan alkalmazásokban működik, mint a Spotify és a YouTube. A HDMI-bemenetek, az élő TV és a tévé saját chipje által dekódolt videók megkerülik</string>
     <string name="cycle_label">Hangmód</string>
     <string name="preset_flat">Normál</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">%1$s óta</string>
     <string name="web_connecting">Csatlakozás a tévéhez</string>
     <string name="web_automatic">Automatikus</string>
-    <string name="web_by_app">Mód alkalmazás szerint</string>
     <string name="web_night_schedule">Éjszaka időzítve</string>
-    <string name="web_apps">Alkalmazások</string>
-    <string name="web_no_change">Nincs változás</string>
     <string name="web_why_night">%1$s időzítve</string>
-    <string name="web_why_app">%1$s alkalmazás szerint</string>
     <string name="web_revoked_title">Ez a kód már nem érvényes</string>
     <string name="web_revoked_body">A tévén új kód készült. Olvasd be újra, hogy tovább vezérelhesd a hangot</string>
     <string name="web_no_connection">Nincs kapcsolat a tévével</string>
     <string name="web_spectrum">Élő spektrum és hangszínszabályzó-görbe</string>
-    <string name="mic_title">Mikrofonteszt</string>
-    <string name="mic_start">Teszt indítása</string>
-    <string name="mic_body">Engedélyezd a mikrofont, majd csapj egy kis zajt a telefon mellett. A sávnak mozognia kell</string>
-    <string name="mic_ok">A mikrofon működik</string>
-    <string name="mic_denied">A böngésző nem engedélyezte a mikrofont</string>
-    <string name="mic_insecure">Ez az oldal nem biztonságos, ezért a böngésző letiltja a mikrofont</string>
-    <string name="mic_link">Mikrofonteszt (HTTPS)</string>
     <string name="eq_hint">OK a szerkesztéshez</string>
     <string name="eq_hint_editing">Nyilak állítanak · Vissza befejez</string>
     <string name="toggle_room">Szobakorrekció</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Fejhallgató</string>
     <string name="output_usb">USB-hang</string>
     <string name="web_compare_hold">Tartsd lenyomva az eredeti hanghoz</string>
-    <string name="web_output">Kimenet</string>
     <string name="cycle_hint">Tartsd az OK-t a távirányítóhoz</string>
     <string name="web_cycle">A távirányító gombján</string>
     <string name="loud_light">enyhe</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">erős</string>
     <string name="toggle_voice">Tiszta beszéd</string>
     <string name="toggle_punch">Basszusütés</string>
-    <string name="toggle_space">Tér</string>
-    <string name="space_small">kicsi</string>
-    <string name="space_medium">közepes</string>
-    <string name="space_large">terem</string>
 </resources>

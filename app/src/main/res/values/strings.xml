@@ -6,7 +6,6 @@
     <string name="effects_off">Effects off</string>
     <string name="phone">Phone</string>
     <string name="mode_label">Mode</string>
-    <string name="toggle_auto">Mode per app</string>
     <string name="toggle_level">Volume leveling</string>
     <string name="toggle_night">Night %1$d–%2$d</string>
     <string name="state_on">on</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Background service is off, the effect stops when you close the app</string>
     <string name="status_off">Factory sound</string>
     <string name="status_night">%1$s by schedule, until %2$d:00</string>
-    <string name="status_app">%1$s for %2$s</string>
     <string name="note">Works in apps like Spotify and YouTube. HDMI inputs, Live TV and video the TV decodes on its own chip go past it</string>
     <string name="cycle_label">Sound mode</string>
     <string name="preset_flat">Standard</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">since %1$s</string>
     <string name="web_connecting">Connecting to the TV</string>
     <string name="web_automatic">Automatic</string>
-    <string name="web_by_app">Mode by app</string>
     <string name="web_night_schedule">Night by schedule</string>
-    <string name="web_apps">Apps</string>
-    <string name="web_no_change">No change</string>
     <string name="web_why_night">%1$s by schedule</string>
-    <string name="web_why_app">%1$s by app</string>
     <string name="web_revoked_title">This code no longer works</string>
     <string name="web_revoked_body">A new code was made on the TV. Scan it again to keep control of the sound</string>
     <string name="web_no_connection">No connection to the TV</string>
     <string name="web_spectrum">Live spectrum and equaliser curve</string>
-    <string name="mic_title">Microphone test</string>
-    <string name="mic_start">Start test</string>
-    <string name="mic_body">Allow the microphone, then make some noise near the phone. The bar should move</string>
-    <string name="mic_ok">The microphone works</string>
-    <string name="mic_denied">The browser did not allow the microphone</string>
-    <string name="mic_insecure">This page is not secure, so the browser blocks the microphone</string>
-    <string name="mic_link">Microphone test (HTTPS)</string>
     <string name="eq_hint">OK to edit</string>
     <string name="eq_hint_editing">Arrows change it · Back when done</string>
     <string name="toggle_room">Room correction</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Headphones</string>
     <string name="output_usb">USB audio</string>
     <string name="web_compare_hold">Hold to hear the original</string>
-    <string name="web_output">Output</string>
     <string name="cycle_hint">Hold OK to add to the remote</string>
     <string name="web_cycle">Under the remote button</string>
     <string name="loud_light">light</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">strong</string>
     <string name="toggle_voice">Clear voice</string>
     <string name="toggle_punch">Bass punch</string>
-    <string name="toggle_space">Space</string>
-    <string name="space_small">small</string>
-    <string name="space_medium">medium</string>
-    <string name="space_large">hall</string>
 </resources>

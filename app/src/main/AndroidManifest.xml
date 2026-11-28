@@ -9,16 +9,8 @@
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <!-- The live spectrum reads the output mix (Visualizer); nothing is recorded or kept. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
-    <!-- The phone page on the home network, only while "Steruj z telefonu" is on. -->
+    <!-- The phone page on the home network, only while it is switched on. -->
     <uses-permission android:name="android.permission.INTERNET" />
-
-    <!-- The app list for the profiles on the phone page. -->
-    <queries>
-        <intent>
-            <action android:name="android.intent.action.MAIN" />
-            <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
-        </intent>
-    </queries>
 
     <application
         android:allowBackup="false"

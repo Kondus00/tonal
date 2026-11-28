@@ -6,7 +6,6 @@
     <string name="effects_off">Эффекты выкл.</string>
     <string name="phone">Телефон</string>
     <string name="mode_label">Режим</string>
-    <string name="toggle_auto">Режим по приложению</string>
     <string name="toggle_level">Выравнивание громкости</string>
     <string name="toggle_night">Ночь %1$d–%2$d</string>
     <string name="state_on">вкл.</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Фоновая служба выключена, эффект пропадёт после закрытия приложения</string>
     <string name="status_off">Заводской звук</string>
     <string name="status_night">%1$s по расписанию, до %2$d:00</string>
-    <string name="status_app">%1$s для %2$s</string>
     <string name="note">Работает в приложениях вроде Spotify и YouTube. Входы HDMI, эфирное ТВ и видео, которое телевизор декодирует своим чипом, его обходят</string>
     <string name="cycle_label">Режим звука</string>
     <string name="preset_flat">Стандарт</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">с %1$s</string>
     <string name="web_connecting">Подключение к телевизору</string>
     <string name="web_automatic">Автоматически</string>
-    <string name="web_by_app">Режим по приложению</string>
     <string name="web_night_schedule">Ночь по расписанию</string>
-    <string name="web_apps">Приложения</string>
-    <string name="web_no_change">Без изменений</string>
     <string name="web_why_night">%1$s по расписанию</string>
-    <string name="web_why_app">%1$s по приложению</string>
     <string name="web_revoked_title">Этот код больше не действует</string>
     <string name="web_revoked_body">На телевизоре создан новый код. Отсканируйте его снова, чтобы продолжить управлять звуком</string>
     <string name="web_no_connection">Нет связи с телевизором</string>
     <string name="web_spectrum">Живой спектр и кривая эквалайзера</string>
-    <string name="mic_title">Тест микрофона</string>
-    <string name="mic_start">Начать тест</string>
-    <string name="mic_body">Разрешите микрофон и пошумите рядом с телефоном. Полоска должна двигаться</string>
-    <string name="mic_ok">Микрофон работает</string>
-    <string name="mic_denied">Браузер не разрешил микрофон</string>
-    <string name="mic_insecure">Эта страница не защищена, поэтому браузер блокирует микрофон</string>
-    <string name="mic_link">Тест микрофона (HTTPS)</string>
     <string name="eq_hint">OK, чтобы редактировать</string>
     <string name="eq_hint_editing">Стрелки меняют · Назад завершает</string>
     <string name="toggle_room">Коррекция комнаты</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Наушники</string>
     <string name="output_usb">USB-аудио</string>
     <string name="web_compare_hold">Удерживайте, чтобы услышать оригинал</string>
-    <string name="web_output">Выход</string>
     <string name="cycle_hint">Удерживайте OK для пульта</string>
     <string name="web_cycle">На кнопке пульта</string>
     <string name="loud_light">слабая</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">сильная</string>
     <string name="toggle_voice">Чистый голос</string>
     <string name="toggle_punch">Удар баса</string>
-    <string name="toggle_space">Пространство</string>
-    <string name="space_small">малое</string>
-    <string name="space_medium">среднее</string>
-    <string name="space_large">зал</string>
 </resources>

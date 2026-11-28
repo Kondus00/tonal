@@ -6,7 +6,6 @@
     <string name="effects_off">Ефекти вимк.</string>
     <string name="phone">Телефон</string>
     <string name="mode_label">Режим</string>
-    <string name="toggle_auto">Режим за програмою</string>
     <string name="toggle_level">Вирівнювання гучності</string>
     <string name="toggle_night">Ніч %1$d–%2$d</string>
     <string name="state_on">увімк.</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Фонова служба вимкнена, ефект зникне після закриття програми</string>
     <string name="status_off">Заводський звук</string>
     <string name="status_night">%1$s за розкладом, до %2$d:00</string>
-    <string name="status_app">%1$s для %2$s</string>
     <string name="note">Працює в програмах на кшталт Spotify і YouTube. Входи HDMI, пряме ТБ і відео, яке телевізор декодує власним чипом, його оминають</string>
     <string name="cycle_label">Режим звуку</string>
     <string name="preset_flat">Стандарт</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">з %1$s</string>
     <string name="web_connecting">Підключення до телевізора</string>
     <string name="web_automatic">Автоматично</string>
-    <string name="web_by_app">Режим за програмою</string>
     <string name="web_night_schedule">Ніч за розкладом</string>
-    <string name="web_apps">Програми</string>
-    <string name="web_no_change">Без змін</string>
     <string name="web_why_night">%1$s за розкладом</string>
-    <string name="web_why_app">%1$s за програмою</string>
     <string name="web_revoked_title">Цей код більше не діє</string>
     <string name="web_revoked_body">На телевізорі створено новий код. Скануйте його ще раз, щоб і далі керувати звуком</string>
     <string name="web_no_connection">Немає зв’язку з телевізором</string>
     <string name="web_spectrum">Живий спектр і крива еквалайзера</string>
-    <string name="mic_title">Тест мікрофона</string>
-    <string name="mic_start">Почати тест</string>
-    <string name="mic_body">Дозвольте мікрофон і пошуміть біля телефона. Смужка має рухатися</string>
-    <string name="mic_ok">Мікрофон працює</string>
-    <string name="mic_denied">Браузер не дозволив мікрофон</string>
-    <string name="mic_insecure">Ця сторінка не захищена, тому браузер блокує мікрофон</string>
-    <string name="mic_link">Тест мікрофона (HTTPS)</string>
     <string name="eq_hint">OK, щоб редагувати</string>
     <string name="eq_hint_editing">Стрілки змінюють · Назад завершує</string>
     <string name="toggle_room">Корекція кімнати</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Навушники</string>
     <string name="output_usb">USB-аудіо</string>
     <string name="web_compare_hold">Утримуйте, щоб почути оригінал</string>
-    <string name="web_output">Вихід</string>
     <string name="cycle_hint">Утримуйте OK для пульта</string>
     <string name="web_cycle">На кнопці пульта</string>
     <string name="loud_light">слабка</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">сильна</string>
     <string name="toggle_voice">Чистий голос</string>
     <string name="toggle_punch">Удар басу</string>
-    <string name="toggle_space">Простір</string>
-    <string name="space_small">малий</string>
-    <string name="space_medium">середній</string>
-    <string name="space_large">зала</string>
 </resources>

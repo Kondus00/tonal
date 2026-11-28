@@ -6,7 +6,6 @@
     <string name="effects_off">Efekty vyp.</string>
     <string name="phone">Telefón</string>
     <string name="mode_label">Režim</string>
-    <string name="toggle_auto">Režim podľa aplikácie</string>
     <string name="toggle_level">Vyrovnanie hlasitosti</string>
     <string name="toggle_night">Noc %1$d–%2$d</string>
     <string name="state_on">zap.</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Služba na pozadí je vypnutá, efekt skončí po zatvorení aplikácie</string>
     <string name="status_off">Továrenský zvuk</string>
     <string name="status_night">%1$s podľa času, do %2$d:00</string>
-    <string name="status_app">%1$s pre %2$s</string>
     <string name="note">Funguje v aplikáciách ako Spotify a YouTube. Vstupy HDMI, živé vysielanie a video dekódované priamo čipom televízora ho obchádzajú</string>
     <string name="cycle_label">Režim zvuku</string>
     <string name="preset_flat">Štandard</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">od %1$s</string>
     <string name="web_connecting">Pripájanie k televízoru</string>
     <string name="web_automatic">Automaticky</string>
-    <string name="web_by_app">Režim podľa aplikácie</string>
     <string name="web_night_schedule">Noc podľa času</string>
-    <string name="web_apps">Aplikácie</string>
-    <string name="web_no_change">Bez zmeny</string>
     <string name="web_why_night">%1$s podľa času</string>
-    <string name="web_why_app">%1$s podľa aplikácie</string>
     <string name="web_revoked_title">Tento kód už nefunguje</string>
     <string name="web_revoked_body">Na televízore bol vytvorený nový kód. Naskenujte ho znova, aby ste mohli ďalej ovládať zvuk</string>
     <string name="web_no_connection">Žiadne pripojenie k televízoru</string>
     <string name="web_spectrum">Živé spektrum a krivka ekvalizéra</string>
-    <string name="mic_title">Test mikrofónu</string>
-    <string name="mic_start">Spustiť test</string>
-    <string name="mic_body">Povoľte mikrofón a urobte pri telefóne trochu hluku. Pruh by sa mal hýbať</string>
-    <string name="mic_ok">Mikrofón funguje</string>
-    <string name="mic_denied">Prehliadač nepovolil mikrofón</string>
-    <string name="mic_insecure">Táto stránka nie je zabezpečená, preto prehliadač blokuje mikrofón</string>
-    <string name="mic_link">Test mikrofónu (HTTPS)</string>
     <string name="eq_hint">OK na úpravy</string>
     <string name="eq_hint_editing">Šípky menia · Späť ukončí</string>
     <string name="toggle_room">Korekcia miestnosti</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Slúchadlá</string>
     <string name="output_usb">Zvuk USB</string>
     <string name="web_compare_hold">Podržte pre pôvodný zvuk</string>
-    <string name="web_output">Výstup</string>
     <string name="cycle_hint">Podržte OK pre ovládač</string>
     <string name="web_cycle">Na tlačidle ovládača</string>
     <string name="loud_light">slabý</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">silný</string>
     <string name="toggle_voice">Čistý hlas</string>
     <string name="toggle_punch">Úder basov</string>
-    <string name="toggle_space">Priestor</string>
-    <string name="space_small">malý</string>
-    <string name="space_medium">stredný</string>
-    <string name="space_large">sála</string>
 </resources>

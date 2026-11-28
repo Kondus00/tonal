@@ -6,7 +6,6 @@
     <string name="effects_off">Efekty wył.</string>
     <string name="phone">Telefon</string>
     <string name="mode_label">Tryb</string>
-    <string name="toggle_auto">Tryb wg aplikacji</string>
     <string name="toggle_level">Wyrównanie głośności</string>
     <string name="toggle_night">Noc %1$d–%2$d</string>
     <string name="state_on">wł.</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Usługa w tle jest wyłączona, efekt zniknie po zamknięciu aplikacji</string>
     <string name="status_off">Dźwięk jak fabrycznie</string>
     <string name="status_night">%1$s według godziny, do %2$d:00</string>
-    <string name="status_app">%1$s dla %2$s</string>
     <string name="note">Działa w aplikacjach, np. Spotify i YouTube. Wejścia HDMI, Live TV i wideo dekodowane bezpośrednio przez układ telewizora go omijają</string>
     <string name="cycle_label">Tryb dźwięku</string>
     <string name="preset_flat">Standard</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">od %1$s</string>
     <string name="web_connecting">Łączenie z telewizorem</string>
     <string name="web_automatic">Automatycznie</string>
-    <string name="web_by_app">Tryb według aplikacji</string>
     <string name="web_night_schedule">Noc według godziny</string>
-    <string name="web_apps">Aplikacje</string>
-    <string name="web_no_change">Bez zmian</string>
     <string name="web_why_night">%1$s według godziny</string>
-    <string name="web_why_app">%1$s według aplikacji</string>
     <string name="web_revoked_title">Ten kod już nie działa</string>
     <string name="web_revoked_body">Na telewizorze wygenerowano nowy kod. Zeskanuj go jeszcze raz, żeby dalej sterować dźwiękiem</string>
     <string name="web_no_connection">Brak połączenia z telewizorem</string>
     <string name="web_spectrum">Widmo na żywo i krzywa korektora</string>
-    <string name="mic_title">Test mikrofonu</string>
-    <string name="mic_start">Rozpocznij test</string>
-    <string name="mic_body">Zezwól na mikrofon i zrób trochę hałasu przy telefonie. Pasek powinien się ruszać</string>
-    <string name="mic_ok">Mikrofon działa</string>
-    <string name="mic_denied">Przeglądarka nie dała dostępu do mikrofonu</string>
-    <string name="mic_insecure">Ta strona nie jest bezpieczna, więc przeglądarka blokuje mikrofon</string>
-    <string name="mic_link">Test mikrofonu (HTTPS)</string>
     <string name="eq_hint">OK, aby edytować</string>
     <string name="eq_hint_editing">Strzałki zmieniają · Wstecz kończy</string>
     <string name="toggle_room">Korekcja pokoju</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Słuchawki</string>
     <string name="output_usb">Dźwięk USB</string>
     <string name="web_compare_hold">Przytrzymaj, żeby usłyszeć oryginał</string>
-    <string name="web_output">Wyjście</string>
     <string name="cycle_hint">Przytrzymaj OK, by dodać do pilota</string>
     <string name="web_cycle">Pod przyciskiem pilota</string>
     <string name="loud_light">lekki</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">mocny</string>
     <string name="toggle_voice">Czysty głos</string>
     <string name="toggle_punch">Uderzenie basu</string>
-    <string name="toggle_space">Przestrzeń</string>
-    <string name="space_small">mała</string>
-    <string name="space_medium">średnia</string>
-    <string name="space_large">sala</string>
 </resources>

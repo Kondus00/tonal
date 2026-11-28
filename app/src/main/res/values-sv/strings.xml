@@ -6,7 +6,6 @@
     <string name="effects_off">Effekter av</string>
     <string name="phone">Telefon</string>
     <string name="mode_label">Läge</string>
-    <string name="toggle_auto">Läge per app</string>
     <string name="toggle_level">Volymutjämning</string>
     <string name="toggle_night">Natt %1$d–%2$d</string>
     <string name="state_on">på</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Bakgrundstjänsten är av, effekten slutar när du stänger appen</string>
     <string name="status_off">Fabriksljud</string>
     <string name="status_night">%1$s enligt schema, till %2$d:00</string>
-    <string name="status_app">%1$s för %2$s</string>
     <string name="note">Fungerar i appar som Spotify och YouTube. HDMI-ingångar, live-tv och video som tv:n avkodar i sitt eget chip går förbi den</string>
     <string name="cycle_label">Ljudläge</string>
     <string name="preset_flat">Standard</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">sedan %1$s</string>
     <string name="web_connecting">Ansluter till tv:n</string>
     <string name="web_automatic">Automatiskt</string>
-    <string name="web_by_app">Läge efter app</string>
     <string name="web_night_schedule">Natt enligt schema</string>
-    <string name="web_apps">Appar</string>
-    <string name="web_no_change">Ingen ändring</string>
     <string name="web_why_night">%1$s enligt schema</string>
-    <string name="web_why_app">%1$s efter app</string>
     <string name="web_revoked_title">Den här koden fungerar inte längre</string>
     <string name="web_revoked_body">En ny kod skapades på tv:n. Skanna den igen för att fortsätta styra ljudet</string>
     <string name="web_no_connection">Ingen anslutning till tv:n</string>
     <string name="web_spectrum">Livespektrum och equalizerkurva</string>
-    <string name="mic_title">Mikrofontest</string>
-    <string name="mic_start">Starta test</string>
-    <string name="mic_body">Tillåt mikrofonen och låt det låta lite vid telefonen. Stapeln ska röra sig</string>
-    <string name="mic_ok">Mikrofonen fungerar</string>
-    <string name="mic_denied">Webbläsaren tillät inte mikrofonen</string>
-    <string name="mic_insecure">Sidan är inte säker, därför blockerar webbläsaren mikrofonen</string>
-    <string name="mic_link">Mikrofontest (HTTPS)</string>
     <string name="eq_hint">OK för att ändra</string>
     <string name="eq_hint_editing">Pilar ändrar · Tillbaka avslutar</string>
     <string name="toggle_room">Rumskorrigering</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Hörlurar</string>
     <string name="output_usb">USB-ljud</string>
     <string name="web_compare_hold">Håll in för att höra originalet</string>
-    <string name="web_output">Utgång</string>
     <string name="cycle_hint">Håll OK för fjärrkontrollen</string>
     <string name="web_cycle">På fjärrkontrollens knapp</string>
     <string name="loud_light">lätt</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">stark</string>
     <string name="toggle_voice">Tydlig röst</string>
     <string name="toggle_punch">Bastryck</string>
-    <string name="toggle_space">Rymd</string>
-    <string name="space_small">liten</string>
-    <string name="space_medium">medel</string>
-    <string name="space_large">sal</string>
 </resources>

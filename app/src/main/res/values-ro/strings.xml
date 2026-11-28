@@ -6,7 +6,6 @@
     <string name="effects_off">Efecte oprite</string>
     <string name="phone">Telefon</string>
     <string name="mode_label">Mod</string>
-    <string name="toggle_auto">Mod pe aplicație</string>
     <string name="toggle_level">Egalizare volum</string>
     <string name="toggle_night">Noapte %1$d–%2$d</string>
     <string name="state_on">pornit</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Serviciul de fundal este oprit, efectul se oprește la închiderea aplicației</string>
     <string name="status_off">Sunet din fabrică</string>
     <string name="status_night">%1$s după program, până la %2$d:00</string>
-    <string name="status_app">%1$s pentru %2$s</string>
     <string name="note">Funcționează în aplicații precum Spotify și YouTube. Intrările HDMI, TV-ul live și video decodat direct de cipul televizorului îl ocolesc</string>
     <string name="cycle_label">Mod sunet</string>
     <string name="preset_flat">Standard</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">din %1$s</string>
     <string name="web_connecting">Conectare la televizor</string>
     <string name="web_automatic">Automat</string>
-    <string name="web_by_app">Mod după aplicație</string>
     <string name="web_night_schedule">Noapte după program</string>
-    <string name="web_apps">Aplicații</string>
-    <string name="web_no_change">Fără schimbare</string>
     <string name="web_why_night">%1$s după program</string>
-    <string name="web_why_app">%1$s după aplicație</string>
     <string name="web_revoked_title">Acest cod nu mai funcționează</string>
     <string name="web_revoked_body">Pe televizor s-a creat un cod nou. Scanează-l din nou ca să controlezi în continuare sunetul</string>
     <string name="web_no_connection">Fără conexiune la televizor</string>
     <string name="web_spectrum">Spectru live și curba egalizatorului</string>
-    <string name="mic_title">Test microfon</string>
-    <string name="mic_start">Pornește testul</string>
-    <string name="mic_body">Permite microfonul, apoi fă puțin zgomot lângă telefon. Bara ar trebui să se miște</string>
-    <string name="mic_ok">Microfonul funcționează</string>
-    <string name="mic_denied">Browserul nu a permis microfonul</string>
-    <string name="mic_insecure">Pagina nu este sigură, așa că browserul blochează microfonul</string>
-    <string name="mic_link">Test microfon (HTTPS)</string>
     <string name="eq_hint">OK pentru editare</string>
     <string name="eq_hint_editing">Săgețile schimbă · Înapoi încheie</string>
     <string name="toggle_room">Corecție cameră</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Căști</string>
     <string name="output_usb">Audio USB</string>
     <string name="web_compare_hold">Ține apăsat ca să auzi originalul</string>
-    <string name="web_output">Ieșire</string>
     <string name="cycle_hint">Ține OK pentru telecomandă</string>
     <string name="web_cycle">Pe butonul telecomenzii</string>
     <string name="loud_light">ușor</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">puternic</string>
     <string name="toggle_voice">Voce clară</string>
     <string name="toggle_punch">Impact bas</string>
-    <string name="toggle_space">Spațiu</string>
-    <string name="space_small">mic</string>
-    <string name="space_medium">mediu</string>
-    <string name="space_large">sală</string>
 </resources>

@@ -6,7 +6,6 @@
     <string name="effects_off">Effetti disattivi</string>
     <string name="phone">Telefono</string>
     <string name="mode_label">Modalità</string>
-    <string name="toggle_auto">Modalità per app</string>
     <string name="toggle_level">Livellamento volume</string>
     <string name="toggle_night">Notte %1$d–%2$d</string>
     <string name="state_on">sì</string>
@@ -14,7 +13,6 @@
     <string name="status_service_off">Il servizio in background è disattivato, l\'effetto si ferma alla chiusura dell\'app</string>
     <string name="status_off">Suono di fabbrica</string>
     <string name="status_night">%1$s secondo l\'orario, fino alle %2$d:00</string>
-    <string name="status_app">%1$s per %2$s</string>
     <string name="note">Funziona in app come Spotify e YouTube. Gli ingressi HDMI, la TV in diretta e i video decodificati direttamente dal chip della TV lo aggirano</string>
     <string name="cycle_label">Modalità audio</string>
     <string name="preset_flat">Standard</string>
@@ -37,23 +35,12 @@
     <string name="connected_since">dalle %1$s</string>
     <string name="web_connecting">Connessione alla TV</string>
     <string name="web_automatic">Automatico</string>
-    <string name="web_by_app">Modalità in base all\'app</string>
     <string name="web_night_schedule">Notte secondo l\'orario</string>
-    <string name="web_apps">App</string>
-    <string name="web_no_change">Nessuna modifica</string>
     <string name="web_why_night">%1$s secondo l\'orario</string>
-    <string name="web_why_app">%1$s in base all\'app</string>
     <string name="web_revoked_title">Questo codice non funziona più</string>
     <string name="web_revoked_body">Sulla TV è stato creato un nuovo codice. Inquadralo di nuovo per continuare a controllare l\'audio</string>
     <string name="web_no_connection">Nessuna connessione alla TV</string>
     <string name="web_spectrum">Spettro dal vivo e curva dell\'equalizzatore</string>
-    <string name="mic_title">Test del microfono</string>
-    <string name="mic_start">Avvia test</string>
-    <string name="mic_body">Consenti il microfono, poi fai un po\' di rumore vicino al telefono. La barra dovrebbe muoversi</string>
-    <string name="mic_ok">Il microfono funziona</string>
-    <string name="mic_denied">Il browser non ha consentito il microfono</string>
-    <string name="mic_insecure">Questa pagina non è sicura, quindi il browser blocca il microfono</string>
-    <string name="mic_link">Test del microfono (HTTPS)</string>
     <string name="eq_hint">OK per modificare</string>
     <string name="eq_hint_editing">Frecce per regolare · Indietro per finire</string>
     <string name="toggle_room">Correzione stanza</string>
@@ -91,7 +78,6 @@
     <string name="output_wired">Cuffie</string>
     <string name="output_usb">Audio USB</string>
     <string name="web_compare_hold">Tieni premuto per sentire l\'originale</string>
-    <string name="web_output">Uscita</string>
     <string name="cycle_hint">Tieni OK per il telecomando</string>
     <string name="web_cycle">Sul tasto del telecomando</string>
     <string name="loud_light">leggero</string>
@@ -99,8 +85,4 @@
     <string name="loud_strong">forte</string>
     <string name="toggle_voice">Voce chiara</string>
     <string name="toggle_punch">Punch dei bassi</string>
-    <string name="toggle_space">Spazio</string>
-    <string name="space_small">piccolo</string>
-    <string name="space_medium">medio</string>
-    <string name="space_large">sala</string>
 </resources>

@@ -164,6 +164,15 @@ for _k in L: L[_k] = L[_k] + L3[_k] + L4[_k]
 for _k in L:
     for _key, _val in OV[_k].items(): L[_k][K.index(_key)] = _val
 
+# Earlier features (per-app modes, the microphone test page, a reverb) left these in the tables above; the app
+# no longer uses them, so they are not written.
+DROP = {"toggle_auto", "status_app", "web_by_app", "web_apps", "web_no_change", "web_why_app", "web_output",
+        "mic_title", "mic_start", "mic_body", "mic_ok", "mic_denied", "mic_insecure", "mic_link",
+        "toggle_space", "space_small", "space_medium", "space_large"}
+_keep = [i for i, k in enumerate(K) if k not in DROP]
+for _k in L: L[_k] = [L[_k][i] for i in _keep]
+K = [K[i] for i in _keep]
+
 def esc(v):
     return v.replace("&", "&amp;").replace("<", "&lt;").replace("'", "\\'").replace('"', '\\"')
 
